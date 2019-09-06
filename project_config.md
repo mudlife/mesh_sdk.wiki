@@ -5,4 +5,9 @@
 
 ![config_1](images/confir_1.PNG)
 ![config_2](images/confir_2.PNG)
+![config_3](images/confir_3.PNG)
 
+配置 Project Targets：
+
+![config_4](images/confir_4.PNG)
+![config_5](images/confir_5.PNG)
