@@ -18,6 +18,7 @@ Mesh <br />
 &emsp;&emsp; --netstack_app_plug.c 应用层文件   （插座） <br />
 &emsp;&emsp; --netstack_app_fan.c 应用层文件   （风扇） <br />
 &emsp;&emsp; --netstack_app_light_infrared.c 应用层文件   （灯带红外） <br />
+&emsp;&emsp; --netstack_app_templet.c 应用层文件   （模板） <br />
 &emsp; --lib <br />
 &emsp;&emsp; --mesh.LIB      库文件 <br />
    
