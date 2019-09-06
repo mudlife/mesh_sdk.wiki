@@ -12,6 +12,7 @@ Mesh <br />
 &emsp;&emsp; --spi.c         SPI操作 <br />
 &emsp;&emsp; --flash.c       flash操作 <br />
 &emsp;&emsp; --system.c      系统文件 <br />
+&emsp;&emsp; --uart.c        串口文件 <br />
 &emsp; --app <br />
 &emsp;&emsp; --netstack_app_light.c 应用层文件   （灯） <br />
 &emsp;&emsp; --netstack_app_plug.c 应用层文件   （插座） <br />
