@@ -6,7 +6,9 @@
 * void app_process(void);
 
 app_init函数是应用层的初始化函数
+
 app_input函数由库调用用来处理应用层的指令
+
 app_process函数是一个应用层进程，程序会循环执行该函数
 
 还有一个可选接口：
